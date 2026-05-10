@@ -1,46 +1,53 @@
-# Spotify Analyzer
+# 🎵 Spotify Analyzer
 
-## Overview
-A Python-based Spotify data analytics project that analyzes music trends, genres, artist popularity, and predicts song popularity using Machine Learning.
+## 📌 Overview
+A data analytics project that explores Spotify music trends, visualizes insights, and analyzes audio features using Python and Machine Learning.
 
-## Technologies Used
+---
+
+## ⚙️ Tech Stack
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Streamlit
 - Scikit-learn
-- Jupyter Notebook
 
-## Features
-- Data Cleaning
-- Exploratory Data Analysis
-- Genre Analysis
-- Artist Analysis
-- Correlation Heatmaps
-- Popularity Prediction Model
+---
 
-## Dataset
-Spotify Tracks Dataset from Kaggle.
+## 📊 Features
+- Top artists & genre analysis
+- Audio feature correlation heatmap
+- Popularity insights
+- Interactive Streamlit dashboard
+- Machine learning-based popularity prediction
 
-## How to Run
+---
+
+## 🚀 How to Run
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook
-```
+streamlit run app.py
 
-## Insights
-- Most energetic genres identified
-- Danceability trends analyzed
-- Feature correlation discovered
-- Popularity prediction implemented
 
-## Project Structure
 
-```text
-datasets/
-charts/
-notebooks/
-src/
-```
+---
+
+# 🧹 3. Clean Code (VERY IMPORTANT)
+
+In `app.py`, make sure:
+
+- No duplicate plots
+- No unnecessary print statements
+- All charts have titles
+
+Add this at top:
+
+```python
+st.set_page_config(page_title="Spotify Analyzer", layout="wide")
+
+
+st.markdown("---")
+st.markdown("Built with ❤️ using Python, Streamlit & Machine Learning")
